@@ -7,6 +7,9 @@ def home():
 	<head>
 		<body>
 			<h1>Hello Sadiya Khan</h1>
+			<h2>You are a great girl</h2>
+			<h3>I can do everything</h3>
+			<h4>Iam the best</h4>
 		</body>
 	</head>
 	</html>"""
